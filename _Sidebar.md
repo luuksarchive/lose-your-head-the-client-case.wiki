@@ -13,7 +13,7 @@
 
 [👤 Luuk](https://github.com/luukbrauckmann)  
 [👤 Ralph](https://github.com/RalphKocken)  
-[👤 Rosa]()  
+[👤 Rosa](https://github.com/rosahoffer)  
 [👤 Sascha]()  
 [👤 Siem](https://github.com/Siem-P)  
 
