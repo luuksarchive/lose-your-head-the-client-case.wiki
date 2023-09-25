@@ -1,8 +1,8 @@
 <h1>
   <a href="../wiki">
-    <picture height="2rem">
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/6be5e88d-cb35-46be-8081-0317998b0f6e">
-      <img alt="logo" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/b22a8fbf-d8a9-44ce-a05e-7c9a4098acc5">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/6be5e88d-cb35-46be-8081-0317998b0f6e" height="2rem">
+      <img alt="logo" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/b22a8fbf-d8a9-44ce-a05e-7c9a4098acc5" height="2rem">
     </picture>
   </a>
 </h1>
