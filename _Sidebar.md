@@ -12,7 +12,7 @@
 ## 👥 Team
 
 [👤 Luuk](https://github.com/luukbrauckmann)  
-[👤 Ralph]()  
+[👤 Ralph](https://github.com/RalphKocken)  
 [👤 Rosa]()  
 [👤 Sascha]()  
 [👤 Siem]()  
