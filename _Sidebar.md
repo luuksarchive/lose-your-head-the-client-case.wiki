@@ -1,4 +1,5 @@
-<h1>Ulti.tv</h1>
+<img src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/6be5e88d-cb35-46be-8081-0317998b0f6e">
+<img src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/b22a8fbf-d8a9-44ce-a05e-7c9a4098acc5">
 
 [🏠 Start](./home)  
 
