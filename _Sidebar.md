@@ -11,7 +11,7 @@
 
 ## 👥 Team
 
-[👤 Luuk]()  
+[👤 Luuk](https://github.com/luukbrauckmann)  
 [👤 Ralph]()  
 [👤 Rosa]()  
 [👤 Sascha]()  
