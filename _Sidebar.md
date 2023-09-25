@@ -1,4 +1,4 @@
-<h1 style="text-align: center;">
+<h1>
   <a href="../wiki">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/6be5e88d-cb35-46be-8081-0317998b0f6e" height="100">
