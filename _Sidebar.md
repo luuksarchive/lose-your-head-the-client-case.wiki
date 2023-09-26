@@ -11,10 +11,10 @@
 
 ## 🔃 Development Life Cycle
 
-[🔍 Analyse](./analyse)  
-[🎨 Ontwerp](./ontwerp)  
-[🏗️ Bouw](./bouw)  
-[🌍 Integratie](./integratie)
+[🔍 Analysis](./analysis)  
+[🎨 Design](./design)  
+[🏗️ Build](./build)  
+[🌍 Integration](./integration)
 
 ## 👥 Team
 
@@ -26,4 +26,4 @@
 
 ## ✨ Extra's
 
-[🗒️ Notities](./notities)  
+[🗒️ Notes](./notes)  
