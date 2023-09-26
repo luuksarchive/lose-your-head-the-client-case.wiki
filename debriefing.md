@@ -31,15 +31,15 @@ Ulti.tv heeft een goed overzicht nodig waar ze alle data van de live wedstrijden
 
 ## Aanleiding
 
-Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is er...
+Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is er ruimte voor verbetering
 
 ## Doelstelling
 
-@Todo
+Als commentator wil ik een overzicht zien van een wedstrijd met data van gebeurtenissen, zodat ik daar commentaar op kan geven. Als assistend van de commentator wil ik real-time data kunnen toevoegen op snelle manier, zodat de commentator dat in zijn overzicht krijgt en commentaar op kan geven.
 
 ## Oplevering
 
-@Todo
+Wij leveren
 
 ## Voorwaarden
 
