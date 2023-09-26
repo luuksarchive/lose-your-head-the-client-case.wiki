@@ -23,19 +23,27 @@ Datum oplevering
 
 ## Achtergrond
 
-Ulti.tv is een platform die ultimate 🥏 wedstrijden uitzend en voorziet van live commentaar. Zij hebben ook een YouTube channel waar ze allerlei soorten video's posten over Ultimate geschiedenis, cultuur en memes.
+UltiTV is een platform die ultimate 🥏 wedstrijden uitzend en voorziet van live commentaar. Zij hebben ook een YouTube channel waar ze allerlei soorten video's posten over Ultimate geschiedenis, cultuur en memes.
 
 ## Opdracht
 
-Ulti.tv heeft een goed overzicht nodig waar ze alle data van de live wedstrijden kunnen zien in één scherm, zodat ze de wedstrijden van commentaar kunnen voorzien. Er moet daarnaast ook een scherm komen waar iemand zo snel en makkelijk mogelijk data kan toevoegen. Deze data moet direct te zien zijn voor commentator (Real Time).
+UltiTV heeft een goed overzicht nodig waar ze alle data van de live wedstrijden kunnen zien in één scherm, zodat ze de wedstrijden van commentaar kunnen voorzien. Er moet daarnaast ook een scherm komen waar iemand zo snel en makkelijk mogelijk data kan toevoegen. Deze data moet direct te zien zijn voor commentator (Real Time).
+
+UltiTV wilt ook dat teams en spelers zichzelf kunnen toevoegen aan het systeem via een formulier en account achtige omgeving. Teams kunnen spelers toevoegen aan hun team. Teams moeten zichzelf ook kunnen aanmelden voor toernooien.
 
 ## Aanleiding
 
-Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is de website best kaal. UltiTV wilt een mooie gebruiksvriendelijke website, zodat het prettig en makkelijk is om de data te zien en in te voeren in real-time.
+UltiTV wilt een mooie gebruiksvriendelijke website, zodat het prettig en makkelijk is om de data te zien en in te voeren in real-time.
+
+Naast het commentaar systeem voegt de commentator nu de teams en spelers handmatig toe. Dit wilt UltiTV graag door de teams zelf laten doen.
 
 ## Doelstelling
 
 Als commentator wil ik een overzicht zien van een wedstrijd met data van gebeurtenissen, zodat ik daar commentaar op kan geven. Als assistend van de commentator wil ik real-time data kunnen toevoegen op snelle manier, zodat de commentator dat in zijn overzicht krijgt en commentaar op kan geven.
+
+Als team wil ik mijzelf kunnen toevoegen aan het systeem, spelers toe kunnen voegen & mijzelf kunnen aanmelden voor een toernooi, zodat de commentators dat zelf niet meer hoeven te doen.
+
+Als speler wil ik mijzelf kunnen toevoegen aan het systeem, zodat een team mij kan koppelen.
 
 ## Oplevering
 
