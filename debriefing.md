@@ -45,7 +45,7 @@ Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is 
 
 ### Uitsluitingen
 
-Dit project wordt gemaakt in SvelteKit. Wij werken uitsluitend met HTML, CSS & JS. Hier stellen wij SvelteKit ook op in.
+Dit project wordt gemaakt in SvelteKit. Wij werken uitsluitend met HTML, CSS & JS. Hier stellen wij SvelteKit ook op in. 
 
 ### Planning
 
