@@ -19,7 +19,7 @@ Datum aanvraag
 25 september 2023
 
 Datum oplevering  
-22 juni 2023
+12 oktober 2023
 
 ## Achtergrond
 
