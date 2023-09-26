@@ -1,11 +1,13 @@
 <h1>
   <a href="../wiki">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/6be5e88d-cb35-46be-8081-0317998b0f6e">
-      <img alt="logo" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/b22a8fbf-d8a9-44ce-a05e-7c9a4098acc5">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/8525c7c2-09d4-4089-a1e1-6cf44bfad8fc">
+      <img alt="logo" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/47314813/4805fd5e-a5fa-4177-a3d8-8a6977fad32b">
     </picture>
   </a>
 </h1>
+![ULTI TV-light]()
+
 
 [🏠 Start](./home)  
 
