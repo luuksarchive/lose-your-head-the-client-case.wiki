@@ -45,7 +45,7 @@ Het doel is om
 
 ### Uitsluitingen
 
-@Todo
+Dit project wordt gemaakt in SvelteKit. Wij werken uitsluitend met HTML, 
 
 ### Planning
 
