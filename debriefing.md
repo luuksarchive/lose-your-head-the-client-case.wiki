@@ -31,7 +31,7 @@ Ulti.tv heeft een goed overzicht nodig waar ze alle data van de live wedstrijden
 
 ## Aanleiding
 
-Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is er ruimte voor verbetering
+Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is de website best kaal. UltiTV wilt een mooie gebruiksvriendelijke website, zodat het prettig en makkelijk is om de data te zien en in te voeren in real-time.
 
 ## Doelstelling
 
