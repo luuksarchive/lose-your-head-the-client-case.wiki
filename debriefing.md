@@ -23,11 +23,11 @@ Datum oplevering
 
 ## Achtergrond
 
-@Todo
+Ulti.tv is een platform die ultimate 🥏 wedstrijden uitzend en voorziet van live commentaar. Zij hebben ook een YouTube channel waar ze allerlei soorten video's posten over Ultimate geschiedenis, cultuur en memes.
 
 ## Opdracht
 
-@Todo
+Ulti.tv heeft een goed overzicht nodig waar ze alle data van de live wedstrijden kunnen zien in één scherm, zodat ze de wedstrijden van commentaar kunnen voorzien. Er moet daarnaast ook een scherm komen waar iemand zo snel en makkelijk mogelijk data kan toevoegen. Deze data moet direct te zien zijn voor commentator (Real Time).
 
 ## Aanleiding
 
