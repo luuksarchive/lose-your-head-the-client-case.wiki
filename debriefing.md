@@ -31,11 +31,11 @@ Ulti.tv heeft een goed overzicht nodig waar ze alle data van de live wedstrijden
 
 ## Aanleiding
 
-@Todo
+Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is er...
 
 ## Doelstelling
 
-@Todo
+Het doel is om 
 
 ## Oplevering
 
@@ -53,7 +53,15 @@ Ulti.tv heeft een goed overzicht nodig waar ze alle data van de live wedstrijden
 
 ### Budget
 
-@Todo
+We werken met 5 mensen aan dit project. Wij verdelen de taken onder elkaar. Er is daardoor een budget van 315 uur voor dit project. Wij verwachten dat het huidige plan ruim binnen dit project past.
+
+Het budget is berekent als volgt:  
+Duur van het project is 3 weken.  
+Er werken 5 developers aan het project.  
+3 dagen per week.  
+7 uur per dag.  
+
+7 x 3 x 5 x 3 = 315 uur
 
 ### Technieken & Expertises
 
