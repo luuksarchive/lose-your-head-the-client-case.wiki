@@ -65,7 +65,7 @@ Er werken 5 developers aan het project.
 
 ### Technieken & Expertises
 
-@Todo
+Voor dit project gaan wij gebruik maken van SvelteKit. Dit is een hele fijne framework en heeft support voor server-side & client-side. Dit geeft ons de mogelijkheid om op een simpelere manier real-time data te implementeren. Om data te kunnen toevoegen, verkrijgen in real-time gaan wij gebruik maken van Supabase. Dit is een relationele database die uit zichzelf al ondersteuning heeft voor real-time data.
 
 ## Gebruikers
 
