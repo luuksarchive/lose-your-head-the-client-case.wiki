@@ -6,7 +6,6 @@
     </picture>
   </a>
 </h1>
-![ULTI TV-light]()
 
 
 [🏠 Start](./home)  
