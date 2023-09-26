@@ -71,3 +71,4 @@ Voor dit project gaan wij gebruik maken van SvelteKit. Dit is een hele fijne fra
 
 ## Gebruikers
 
+Het overzicht is voor de commentator en het data invoer scherm is voor de assistent van de commentator.
