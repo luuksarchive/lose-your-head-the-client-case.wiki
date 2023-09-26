@@ -49,7 +49,9 @@ Het doel is om
 
 ### Planning
 
-Wij hebben 3 weken voor dit project. Wij hebben de briefing onderling besproken en een plan gemaakt. Luuk zet de omgeving op en regelt de data. Rosa & Ralph gaan aan de slag met het ontwerp. Ondertussen gaan Siem & Luuk data models en de data op orde maken. Rosa, Ralph & Sascha gaan daarna aan de slag met de code. Luuk & Siem helpen hierbij en zullen de data gerelateerde elementen afhandelen. 
+Wij hebben 3 weken voor dit project. Wij hebben de briefing onderling besproken en een plan gemaakt. Luuk zet de omgeving op en regelt de data. Rosa & Ralph gaan aan de slag met het ontwerp. Ondertussen gaan Siem & Luuk data models en de data op orde maken. Rosa, Ralph & Sascha gaan daarna aan de slag met de code. Luuk & Siem helpen hierbij en zullen de data gerelateerde elementen afhandelen.
+
+Elke week gaan we een stand-up houden over wat de stand van zaken zijn. Wij zullen na deze stand-up de opdrachtgever eventueel informeren over of er mogelijk wijzigingen zijn in het project.
 
 ### Budget
 
