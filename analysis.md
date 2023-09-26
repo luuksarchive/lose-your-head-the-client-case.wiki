@@ -1,4 +1,4 @@
-# 🔍 Analyse
+# 🔍 Analysis
 
 ## Briefing
 
@@ -8,7 +8,7 @@
 
 @todo
 
-## Team Kanvas
+## Team Canvas
 
 > Hier plakken
 
