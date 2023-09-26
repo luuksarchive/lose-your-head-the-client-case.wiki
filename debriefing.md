@@ -35,7 +35,7 @@ Het huidige systeem is gemaakt door Tom. Tom is geen front-end'er én daarom is 
 
 ## Doelstelling
 
-Het doel is om 
+@Todo
 
 ## Oplevering
 
@@ -45,7 +45,7 @@ Het doel is om
 
 ### Uitsluitingen
 
-Dit project wordt gemaakt in SvelteKit. Wij werken uitsluitend met HTML, 
+Dit project wordt gemaakt in SvelteKit. Wij werken uitsluitend met HTML, CSS & JS. Hier stellen wij SvelteKit ook op in.
 
 ### Planning
 
