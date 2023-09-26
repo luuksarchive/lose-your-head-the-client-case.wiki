@@ -39,7 +39,7 @@ Als commentator wil ik een overzicht zien van een wedstrijd met data van gebeurt
 
 ## Oplevering
 
-Wij leveren
+@Todo
 
 ## Voorwaarden
 
@@ -71,4 +71,3 @@ Voor dit project gaan wij gebruik maken van SvelteKit. Dit is een hele fijne fra
 
 ## Gebruikers
 
-@Todo
