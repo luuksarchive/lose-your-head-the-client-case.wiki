@@ -49,7 +49,7 @@ Het doel is om
 
 ### Planning
 
-@Todo
+Wij hebben 3 weken voor dit project. Wij hebben de briefing onderling besproken en een plan gemaakt. Luuk zet de omgeving op en regelt de data. Rosa & Ralph gaan aan de slag met het ontwerp. Ondertussen gaan Siem & Luuk data models en de data op orde maken. Rosa, Ralph & Sascha gaan daarna aan de slag met de code. Luuk & Siem helpen hierbij en zullen de data gerelateerde elementen afhandelen. 
 
 ### Budget
 
