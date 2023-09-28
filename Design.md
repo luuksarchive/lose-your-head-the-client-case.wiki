@@ -19,3 +19,10 @@ Next, we contemplated a user-friendly way to add points. Our clients did this al
 **Check out the design for adding a point below:**
 
 <img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/656c6b43-8268-4ea5-888f-66746443a713">
+
+## prototype animations
+Sascha went over the design and made the design interactive. This was done so that we were given the opportunity to send a prototype to the customer. The hoevers that were made were made with variable, prototype animations & smart animation, some are new techniques in figma that is still in beta. This may cause some pages or hover elements to jump slightly (we cannot do anything about this).
+
+Because I wanted to apply this new technology, I thought it would be useful to put the existing design in a car layout so that it all has the same spacing and width. By doing this, I came across things on some pages that were different from other pages and I was able to adjust them properly.
+
+Here you can see the life prototype:<br>https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=43-49309&t=5l9ZgnDgnQpwI0JF-0&scaling=min-zoom&page-id=43%3A49308&starting-point-node-id=43%3A49309
