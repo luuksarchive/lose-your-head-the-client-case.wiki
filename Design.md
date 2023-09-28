@@ -25,4 +25,9 @@ Sascha went over the design and made the design interactive. This was done so th
 
 Because I wanted to apply this new technology, I thought it would be useful to put the existing design in a car layout so that it all has the same spacing and width. By doing this, I came across things on some pages that were different from other pages and I was able to adjust them properly.
 
+I have also come up with different names and club names, now we can adjust the design to fit the names or handle the names in a different way. the name varies per club and player so now we can take into account that everything fits in this design.
+
+<img width="700" alt="player list" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/36ff0240-3270-4c48-b33d-0e3963650712">
+<img width="700" alt="club list" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/27cf9c58-e83c-4fdc-8cd8-a4bc77f62c7d">
+
 Here you can see the life prototype:<br>https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=43-49309&t=5l9ZgnDgnQpwI0JF-0&scaling=min-zoom&page-id=43%3A49308&starting-point-node-id=43%3A49309
