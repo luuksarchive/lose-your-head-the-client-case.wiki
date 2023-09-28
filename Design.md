@@ -23,6 +23,10 @@ Next, we contemplated a user-friendly way to add points. Our clients did this al
 ## prototype animations
 Sascha went over the design and made the design interactive. This was done so that we were given the opportunity to send a prototype to the customer. The hoevers that were made were made with variable, prototype animations & smart animation, some are new techniques in figma that is still in beta. This may cause some pages or hover elements to jump slightly (we cannot do anything about this).
 
+### all variable's
+<img width="700" alt="all variable's" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/c3e3ce0b-e844-412c-9f26-2e0c36d19ecf">
+
+
 Because I wanted to apply this new technology, I thought it would be useful to put the existing design in a car layout so that it all has the same spacing and width. By doing this, I came across things on some pages that were different from other pages and I was able to adjust them properly.
 
 I have also come up with different names and club names, now we can adjust the design to fit the names or handle the names in a different way. the name varies per club and player so now we can take into account that everything fits in this design.
