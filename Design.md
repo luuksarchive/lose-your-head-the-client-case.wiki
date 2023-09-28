@@ -8,11 +8,13 @@ Onze eerste focus lag op het creëren van een toernooi, waarbij we ons al snel r
 
 <img width="800" alt="Schermafbeelding 2023-09-28 om 13 48 30" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/52d707ef-622b-46d4-ae01-896dbdd090e5">
 
+
 Hierna hebben Ralph en Rosa hun aandacht gericht op het uitwerken van het dashboard voor een wedstrijd. Hierbij hebben we gekeken naar het aantal spelers, de puntentelling, de teams die tegen elkaar spelen en een scoreboard.
 
 **Bekijk hieronder het design van het dashboard:**
 
 <img width="800" alt="Schermafbeelding 2023-09-28 om 13 49 28" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/9c108334-12c0-4e86-983e-1fe447a1d12e">
+
 
 Vervolgens hebben we nagedacht over een gebruiksvriendelijke manier om punten toe te voegen. Onze opdrachtgevers deden dit alles op één scherm, maar we besloten een aparte weergave te maken. Dit maakt het eenvoudiger en sneller om punten toe te wijzen aan teams.
 
