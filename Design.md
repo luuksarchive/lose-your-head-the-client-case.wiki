@@ -1,23 +1,21 @@
-## Ontwerpen
+## Designs
 
-Ralph en Rosa hebben de taak op zich genomen door te werken aan het ontwerp van de UltiTV - Commentary Tool. Als team zijn we gestart met het schetsen van een wireflow, die we vervolgens digitaal hebben uitgewerkt in Figma. Ralph en Rosa hebben het ontwerpproces voortgezet in Figma, waarbij we nauwlettend hebben gelet op de wensen van de opdrachtgever.
+Ralph and Rosa have taken on the task of working on the design of UltiTV - Commentary Tool. As a team, we began by sketching a wireflow, which we then digitally translated into Figma. Ralph and Rosa continued the design process in Figma, closely adhering to the client's requirements.
 
-Onze eerste focus lag op het creëren van een toernooi, waarbij we ons al snel realiseerden dat het noodzakelijk was om ook spelers en teams te kunnen aanmaken. Deze functionaliteiten hebben we vervolgens uitvoerig ontworpen. Na deze fase hebben we een stand-up gehouden met het team om de flow van het ontwerp uit te leggen. Het team was enthousiast over het design en stemde in met onze benadering.
+Our initial focus was on creating a tournament, and we soon realized the need to create players and teams as well. We extensively designed these functionalities. After this phase, we held a stand-up meeting with the team to explain the design flow. The team was enthusiastic about the design and approved our approach.
 
-**Bekijk hieronder de flow van ons ontwerp:**
+**Check out the flow of our design below:**
 
-<img width="800" alt="Schermafbeelding 2023-09-28 om 13 48 30" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/52d707ef-622b-46d4-ae01-896dbdd090e5">
+<img width="700" alt="Schermafbeelding 2023-09-28 om 13 48 30" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/52d707ef-622b-46d4-ae01-896dbdd090e5">
 
+Following this, Ralph and Rosa turned their attention to developing the dashboard for a match. Here, we considered the number of players, scoring, the teams playing against each other, and a scoreboard.
 
-Hierna hebben Ralph en Rosa hun aandacht gericht op het uitwerken van het dashboard voor een wedstrijd. Hierbij hebben we gekeken naar het aantal spelers, de puntentelling, de teams die tegen elkaar spelen en een scoreboard.
+**Check out the dashboard design below:**
 
-**Bekijk hieronder het design van het dashboard:**
+<img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 28" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/9c108334-12c0-4e86-983e-1fe447a1d12e">
 
-<img width="800" alt="Schermafbeelding 2023-09-28 om 13 49 28" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/9c108334-12c0-4e86-983e-1fe447a1d12e">
+Next, we contemplated a user-friendly way to add points. Our clients did this all on one screen, but we decided to create a separate view. This makes it simpler and faster to assign points to teams.
 
+**Check out the design for adding a point below:**
 
-Vervolgens hebben we nagedacht over een gebruiksvriendelijke manier om punten toe te voegen. Onze opdrachtgevers deden dit alles op één scherm, maar we besloten een aparte weergave te maken. Dit maakt het eenvoudiger en sneller om punten toe te wijzen aan teams.
-
-**Bekijk hieronder het design van het toevoegen van een punt:**
-
-<img width="800" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/656c6b43-8268-4ea5-888f-66746443a713">
+<img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/656c6b43-8268-4ea5-888f-66746443a713">
