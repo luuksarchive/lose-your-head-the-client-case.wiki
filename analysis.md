@@ -18,6 +18,10 @@ Ulti.tv wants a system where they can view & add live match data and comment on 
 For UltiTV, we are going to merge two existing websites into one. This means that all data, including statistics per team, must be displayed legibly. Background information on each individual player should also be available. In addition, the website should have enough color contrast due to the time and location of a match and should have the fastest possible loading time.
 [See full debriefing](/debriefing)
 
+
+### Questions for next contact moment
+
+
 ## Team Canvas
 
 <img width="800" alt="Schermafbeelding 2023-09-28 om 13 26 51" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/64197688/63784b4a-fbb3-424c-b7f1-6a211154c68e">
