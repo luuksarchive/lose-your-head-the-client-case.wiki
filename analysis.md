@@ -2,7 +2,12 @@
 
 ## Briefing
 
-@todo
+Ik heb tijdens de briefing goed zitten luisteren wat de opdracht is. Ik heb notaties gemaakt van wat we moeten maken en wat we daar voor nodig hebben. Ik ben blijven doorvragen om zo veel mogelijk van de opdracht te weten. Tijdens en na afloop herhaalde ik besproken onderdelen om te verifiëren dat ik het inderdaad goed begrijp. Nu denk ik een goed beeld heb van wat de opdracht is en moet gaan worden.
+
+<img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/5407ac7f-8216-430f-aa21-3d55ac424ece">
+<img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/d86a2743-876e-4aa2-93b6-d3f940f20945">
+<img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/4773d181-4208-4399-8252-0255f854322a">
+
 
 ## Debriefing
 
