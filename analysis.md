@@ -31,4 +31,8 @@ For UltiTV, we are going to merge two existing websites into one. This means tha
 
 <img width="800" alt="Schermafbeelding 2023-09-28 om 13 26 51" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/64197688/63784b4a-fbb3-424c-b7f1-6a211154c68e">
 
+## Supabase
+
+We are planning to go with Supabase as database. Supabase is a database where we can store relational data. This will be very handy, because we have a lot of relational data and we think that this is the most optimized way to store the data. Another big thing of why we decided to go with Supabase is that the database allowes us to keep een eye out for real-time changes will is ofcourse one of the most important things of this tool. A assistant can add events or statistics and the commentator will see it appear in his screen immediately.
+
 
