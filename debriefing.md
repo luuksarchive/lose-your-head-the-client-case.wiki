@@ -53,7 +53,7 @@ Als speler wil ik mijzelf kunnen toevoegen aan het systeem, zodat een team mij k
 
 ### Uitsluitingen
 
-Dit project wordt gemaakt in SvelteKit. Wij werken uitsluitend met HTML, CSS & JS. Hier stellen wij SvelteKit ook op in. 
+Dit project wordt gemaakt in SvelteKit. Wij werken uitsluitend met HTML, CSS & JS. Hier stellen wij SvelteKit ook op in. In Supabase zullen wij een database leveren met relationele data. Wij gaan hierbij verder niet werken aan ingewikkelde tabel regels.
 
 ### Planning
 
