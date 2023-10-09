@@ -1,0 +1,6 @@
+- Add player knop bij het toevoegen van players aan teams.
+- Check of een player al bestaad.
+- Record count in tabellen.
+- Zero state voor de matches bij tournament aanmaken.
+- Match aanmaken. Heeft een field location ipv een andere locatie dan toernooi.
+- Men, Women of mixed. Is een Devisie (Devision).

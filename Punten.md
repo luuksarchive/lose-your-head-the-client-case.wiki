@@ -1,2 +1,0 @@
-- Add player knop bij het toevoegen van players aan teams.
-- Check of een player al bestaad.
