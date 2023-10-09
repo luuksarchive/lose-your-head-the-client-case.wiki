@@ -9,3 +9,4 @@
 - Seeding uit de toornooi matches.
 - Start timer knop misschien ergens anders?
 - Add point. Er kan maar 1 team op offense of defence, dus wanneer de ene offence is, is de andere automatisch defence. Er hoeven 4 knoppen te staan.
+- O & D kan weg. Is niet relevante informatie.
