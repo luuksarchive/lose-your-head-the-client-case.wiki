@@ -4,3 +4,8 @@
 - Zero state voor de matches bij tournament aanmaken.
 - Match aanmaken. Heeft een field location ipv een andere locatie dan toernooi.
 - Men, Women of mixed. Is een Devisie (Devision).
+- Kijken naar de plek van de buttons.
+- Kleine subtitel bij algemeen. Laten zien op welke pagina je zit en in welke pad.
+- Seeding uit de toornooi matches.
+- Start timer knop misschien ergens anders?
+- Add point. Er kan maar 1 team op offense of defence, dus wanneer de ene offence is, is de andere automatisch defence. Er hoeven 4 knoppen te staan.
