@@ -21,3 +21,4 @@
 - Players in het veld onderscheiden van de rest.
 - Stats commentating & keeping.
 - Teams bestaan uit een country of club.
+- Tournaments hebben dagen en match slots.
