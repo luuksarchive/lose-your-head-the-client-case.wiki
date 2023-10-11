@@ -23,3 +23,8 @@
 - Teams bestaan uit een country of club.
 - Tournaments hebben dagen en match slots.
 - Round wordt game status met een open text veld.
+- Division van tevoren aan een team koppelen.
+
+
+Wellicht:
+- Container Queries op de commentate -> playerlists, om team groottes van 25 te containen.
