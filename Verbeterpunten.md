@@ -1,3 +1,5 @@
+## Sessie 1
+
 - Add player knop bij het toevoegen van players aan teams.
 - Check of een player al bestaad.
 - Record count in tabellen.
@@ -11,3 +13,7 @@
 - Add point. Er kan maar 1 team op offense of defence, dus wanneer de ene offence is, is de andere automatisch defence. Er hoeven 4 knoppen te staan.
 - O & D kan weg. Is niet relevante informatie.
 - Detail speler openklappen in rij ipv de dialog.
+
+## Sessie 2
+
+- Rug nummers of namen (switch). In statistieken overzicht.
