@@ -22,3 +22,4 @@
 - Stats commentating & keeping.
 - Teams bestaan uit een country of club.
 - Tournaments hebben dagen en match slots.
+- Round wordt game status met een open text veld.
