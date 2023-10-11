@@ -17,3 +17,6 @@
 ## Sessie 2
 
 - Rug nummers of namen (switch). In statistieken overzicht.
+- Stats pagina echt op een scherm.
+- Players in het veld onderscheiden van de rest.
+- Stats commentating & keeping.
