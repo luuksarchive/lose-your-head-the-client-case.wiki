@@ -29,4 +29,4 @@
 - Samenwerking & communicatie was erg fijn.
   - Communicatie was vooral via teams om updates aan elkaar te geven. Op school werd een stand-up om voortgang te bespreken.
 - Het was duidelijk waar iedereen mee bezig was.
-- 
+
