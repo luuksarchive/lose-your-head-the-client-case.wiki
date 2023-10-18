@@ -24,6 +24,9 @@
 - Tournaments hebben dagen en match slots.
 - Round wordt game status met een open text veld.
 - Division van tevoren aan een team koppelen.
+- Turnover en Block kunnen toevoegen in de stats keeper.
+
+
 
 
 Wellicht:
