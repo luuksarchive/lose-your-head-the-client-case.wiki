@@ -22,7 +22,7 @@
 [👤 Luuk](https://github.com/luukbrauckmann)  
 [👤 Ralph](https://github.com/RalphKocken)  
 [👤 Rosa](https://github.com/rosahoffer)  
-[👤 Sascha]()  
+[👤 Sascha](https://github.com/Sascha-davidson)  
 [👤 Siem](https://github.com/Siem-P)  
 
 ## ✨ Extra's
